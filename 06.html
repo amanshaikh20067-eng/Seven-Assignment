@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Demo</title>
+
+    <style>
+
+        body{
+            background-color: lightyellow;
+        }
+
+        .main{
+            text-align: center;
+        }
+
+        .title{
+            color: green;
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        .subtitle{
+            font-size: 20px;
+            font-style: italic;
+        }
+
+        #special{
+            color: red;
+            font-size: 25px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Inline CSS -->
+
+    <p style="
+        color:blue;
+        font-size:30px;
+        text-align:center;
+        ">
+        This is Inline CSS
+    </p>
+
+    <hr>
+
+    <!-- Internal CSS -->
+
+    <div class="main">
+
+        <div class="title">
+            GeeksForGeeks
+        </div>
+
+        <div class="subtitle">
+            A computer science portal for geeks
+        </div>
+
+        <p id="special">
+            This is ID selector example
+        </p>
+
+    </div>
+
+    <hr>
+
+    <!-- Span Example -->
+
+    <p>
+        This is
+        <span style="color:red; font-weight:bold;">
+            SPAN TAG
+        </span>
+        example.
+    </p>
+
+</body>
+</html>

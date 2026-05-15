@@ -1,0 +1,27 @@
+body{
+    background-color: powderblue;
+    font-family: Arial;
+}
+
+.main{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.heading{
+    color: green;
+    font-size: 50px;
+}
+
+#para{
+    font-size: 22px;
+    color: darkblue;
+}
+
+.box{
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid black;
+}

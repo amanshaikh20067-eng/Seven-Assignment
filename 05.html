@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Forms and JavaScript</title>
+
+    <script>
+        function sayHello() {
+            document.getElementById("demo").innerHTML =
+            "Hello World!";
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form>
+
+        <label>First Name:</label><br>
+        <input type="text"
+               placeholder="Enter first name">
+        <br><br>
+
+        <label>Password:</label><br>
+        <input type="password"
+               placeholder="Enter password">
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date">
+        <br><br>
+
+        <label>Telephone:</label><br>
+        <input type="tel"
+               placeholder="Enter phone number">
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email"
+               placeholder="Enter email">
+        <br><br>
+
+        <label>Country:</label><br>
+
+        <select>
+            <option>India</option>
+            <option>USA</option>
+            <option>Canada</option>
+        </select>
+
+        <br><br>
+
+        <label>Message:</label><br>
+
+        <textarea rows="5" cols="30"
+        placeholder="Write something...">
+        </textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h1>JavaScript Example</h1>
+
+    <button onclick="sayHello()">
+        Click Me
+    </button>
+
+    <p id="demo"></p>
+
+</body>
+</html>
